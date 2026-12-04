@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+
+## v2.1.1 (2026-12-04)
+
+### 🔒 Security & Dependency Maintenance
+- **Upgraded minimum Django version to `>=5.2.20,<6.0`** to resolve upstream Django security advisories.
+- **Updated `beautifulsoup4` requirement to `>=4.13.4`**.
+- **Removed unused runtime dependencies** (`requests` and `nh3`) from `setup.py` for a lighter, cleaner installation.
+- **Simplified `requirements.txt`** to delegate directly to `setup.py` (`-e .`).
+
+
 ## [2.1.0] - 2026-11-13
 
 ### Added
