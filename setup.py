@@ -2,14 +2,12 @@ from setuptools import setup, find_packages
 
 setup(
     name="django-email-sender",
-    version="2.1.0",
+    version="2.1.1",
     packages=find_packages(),
     include_package_data=True,
     install_requires=[
-        "Django>=5.2,<6.0",
-        "requests>=2.31",
-        "beautifulsoup4>=4.13",
-        "nh3>=0.2.21",
+        "Django>=5.2.20,<6.0",
+        "beautifulsoup4>=4.13.4",
     ],
     author="Egbie Uku",
     author_email="egbieuku@hotmail.com",
