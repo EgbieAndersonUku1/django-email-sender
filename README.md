@@ -1,5 +1,7 @@
 [![Downloads](https://static.pepy.tech/badge/django-email-sender)](https://pepy.tech/project/django-email-sender)
 [![PyPI version](https://shields.io)](https://pypi.org/project/django-email-sender/)
+[![Run Django Tests](https://github.com)](https://github.com)
+
 
 
 📚 **Documentation**: [View the full documentation here](https://django-email-sender.readthedocs.io/en/latest/)
