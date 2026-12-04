@@ -1,7 +1,6 @@
 [![Downloads](https://static.pepy.tech/badge/django-email-sender)](https://pepy.tech/project/django-email-sender)
-[![PyPI version](https://shields.io)](https://pypi.org/project/django-email-sender/)
-[![Run Django Tests](https://github.com)](https://github.com)
-
+[![PyPI version](https://img.shields.io/pypi/v/django-email-sender)](https://pypi.org/project/django-email-sender/)
+[![Django Tests](https://github.com/EgbieAndersonUku1/django-email-sender/actions/workflows/tests.yml/badge.svg)](https://github.com/EgbieAndersonUku1/django-email-sender/actions/workflows/tests.yml)
 
 
 📚 **Documentation**: [View the full documentation here](https://django-email-sender.readthedocs.io/en/latest/)
