@@ -28,6 +28,8 @@ class EmailPayload(EmailBase):
         body_text (str): The plain text content of the email body.
         context (dict): Context data used for template rendering.
         headers (dict): Custom headers to include with the email.
+        idempotency_key (str): A unique string used to ensure the operation
+            is only performed once, even if retried multiple times.
     """
 
     from_email: str

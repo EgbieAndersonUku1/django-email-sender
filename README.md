@@ -4,7 +4,7 @@
 
 📚 **Documentation**: [View the full documentation here](https://django-email-sender.readthedocs.io/en/latest/)
 
-# 📧 Django Email Sender — v2.1.0
+# 📧 Django Email Sender — v2.1.1
 
 Django Email Sender is a lightweight and highly customisable utility for sending emails in Django using rich templates and a clean, chainable API.
 
@@ -1302,10 +1302,9 @@ This syntax is not available in versions prior to Python 3.10, so attempting to 
   List of required dependencies (install with `pip install -r requirements.txt`)
 
 ## Compatibility
+**Verified test environment for v2.1.1:** Python 3.13.13 and Django 5.2.20 (20 unit tests passed).
 
-**Verified test environment for v2.1.0:** Python 3.13.13 and Django 5.2.1 (20 unit tests passed).
-
-**Declared dependency range in `setup.py`:** `Django>=3.2,<6.0`. This permits older Django versions on compatible Python versions, but the v2.1.0 test run reported here does **not** establish compatibility with Django 3.2, 4.x, or 5.0–5.1. Support for those combinations needs separate testing.
+**Declared dependency range in setup.py:** `Django>=5.2.20,<6.0` and `beautifulsoup4>=4.13.4`. This permits older Django versions on compatible Python versions, but the v2.1.0 test run reported here does **not** establish compatibility with Django 3.2, 4.x, or 5.0–5.1. Support for those combinations needs separate testing.
 
 **Python requirement:** `>=3.10,<3.14`. Python 3.10–3.12 have not been verified by the reported test run.
 
